@@ -1,0 +1,7 @@
+{
+  "name": "Grand Luxury Interactive Christmas Tree",
+  "description": "A Trump-style luxury 3D Christmas tree experience with Gemini-powered hand gesture control.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
